@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tonginhome-cmd.github.io/biz/sitemap.xml
+Sitemap: https://biz-bzcj.netlify.app/sitemap.xml
